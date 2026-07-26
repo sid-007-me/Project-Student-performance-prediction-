@@ -13,10 +13,30 @@ st.sidebar.write("Algorithm: Classification")
 st.sidebar.write("Target: Student Performance")
 st.sidebar.write("Developed using Python, Scikit-learn & Streamlit")
 
+st.sidebar.title("🎓 Student Performance Predictor")
+
+st.sidebar.markdown("---")
+
+st.sidebar.subheader("📊 Model")
+st.sidebar.write("Random Forest Classifier")
+
+st.sidebar.subheader("📈 Accuracy")
+st.sidebar.success("97.2%")
+
+st.sidebar.subheader("🛠️ Technologies")
+st.sidebar.write("• Python")
+st.sidebar.write("• Scikit-learn")
+st.sidebar.write("• Pandas")
+st.sidebar.write("• Streamlit")
+
+st.sidebar.markdown("---")
+
+st.sidebar.info("Fill in all student details and click **Predict** to estimate the student's academic performance.")
 
 st.title("🎓 Student Performance Predictor")
 
 gender = st.selectbox("Gender", label_encoders["Gender"].classes_)
+
 age = st.number_input("Age", 10, 30, 18)
 grade = st.selectbox("Grade Level", label_encoders["Grade_Level"].classes_)
 attendance = st.slider("Attendance", 0, 100, 80)
